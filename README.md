@@ -1,33 +1,30 @@
-# Hespethorn
+# 你好，我是 Hespethorn 👋
 
-**AI 应用工程师 · 智能体控制与临机决策**  
-AI Application Engineer · Autonomous Agents and Real-Time Decision-Making
+**AI 应用工程师｜识别结果分析 · 临机决策 · 智能体应用**
 
-我本科是土木工程，现在做 AI 应用工程，主要方向是智能体控制与操作。我参与的是一条完整的应用链路：系统先识别环境与目标，再根据当前态势做临机判断，最后把决策交给执行模块，并用反馈确认结果。船舶避障是这条链路的一个实际应用。
+在船舶避障场景里，识别到一艘船只是第一步。数据是什么时候来的？它描述的是不是当前态势？如果结果断了一段，恢复后又该怎么接上？这些是我在应用侧要处理的问题。
 
-## 我在做什么
+## ⚓ 从识别结果到可用的决策输入
 
-- **目标识别与状态感知。** 将视觉模型接入实时视频流，结合定位、航行状态等信息，为下游提供可用的环境描述。除了识别结果，也关注数据是否及时、连续，以及不确定性是否能传递给下游。
-- **临机决策。** 在船舶避障等场景中，环境会在任务执行过程中变化。我关注系统怎样根据新信息更新判断，以及感知输入延迟或缺失时，如何识别当前决策依据是否仍然有效。
-- **智能体控制与操作。** 参与感知、决策和执行模块的接口集成与联调。验证的不只是指令能不能发出，也包括执行状态能不能反馈，以及异常、中断和恢复能不能被观察到。
-- **模型部署与运行验证。** 将视觉推理接入工程系统，检查端到端延迟、持续运行稳定性和输入中断后的恢复。模型离线表现只是其中一项，整条链路在真实输入下能否稳定工作同样重要。
+我参与的项目围绕智能体的临机决策、控制与操作。模型训练由同事负责，我的工作从**接收识别结果**开始：分析输出、把它和其他状态信息放到一起做计算，再将结果交给决策或控制模块使用。
 
-## 独立研究：运行时配置与软件可靠性
+- **接入与核对** · 处理识别结果、船舶自动识别系统（AIS）和导航状态等输入，核对数据何时产生、是否缺失、能否放在一起比较。
+- **分析与计算** · 结合船体状态理解识别结果，把零散的观测整理成下游能用的状态；遇到信息滞后或互相矛盾时，保留不确定性，不把旧结果当成当前事实。
+- **联调与验证** · 通过消息接口连接上下游，观察计算结果有没有被正确接收和使用。除了正常流程，也检查输入中断、恢复与状态不一致时的系统表现。
 
-工作之外，我研究软件运行时如何安全地更改配置。关注两个具体问题：热更新和回滚时，并发读取能否始终看到同一份自洽的配置？长时间运行、频繁更新时，旧版本的保留会带来多少内存与延迟开销？我用可复现的对照实验区分已经验证的行为和仍待验证的假设。
+**工程工具** · C++ / Python · MQTT / Protobuf · Linux / Git / CMake
 
-## 常用工具
+## 🔬 工作之外：运行时配置与可靠性
 
-| 用途 | 技术 |
-| --- | --- |
-| 视觉模型与推理集成 | Python、PyTorch、OpenCV、ONNX |
-| 应用服务与设备接口 | C++、MQTT、Protobuf、RTSP |
-| 构建、部署与验证 | Linux、Git、CMake |
+我从土木工程转向软件，现在也独立研究运行时配置。热更新时，两个相关字段会不会被读成不同版本？历史列表里只留了几代配置，如果有消费者一直拿着旧视图，实际内存又会怎样？我喜欢把这类问题缩成能复现的小实验，再用测量回答。
 
-## In English
+- **并发一致性** · 不可变快照、热更新与回滚，关注读者实际能看到什么。
+- **稳定性与开销** · 对照测试、长时间运行与资源观测，关注代价在哪里、结论在哪些条件下成立。
 
-I’m an **AI application engineer** working on autonomous agents, with a focus on object recognition, real-time decision-making, and control and execution. Vessel collision avoidance is one application. My work spans connecting perception to downstream modules, deploying vision inference, and validating how the full system behaves when inputs are delayed, lost, or restored.
+## 🌐 In English
 
-My independent research focuses on runtime configuration: how to preserve consistent reads during updates and rollback, and what version retention costs under sustained load.
+I’m an **AI application engineer** working on the application side of autonomous agents. My work starts with recognition outputs: I analyze them alongside other runtime inputs, compute the state that downstream modules need, and verify the handoff to decision and control components. Vessel collision avoidance is one application. My teammates train the recognition models.
 
-**联系 / Contact:** [17362995493@163.com](mailto:17362995493@163.com)
+Outside work, I run reproducible experiments on runtime configuration, concurrent reads, and the cost of retaining historical state.
+
+**联系 / Contact** · [17362995493@163.com](mailto:17362995493@163.com)
