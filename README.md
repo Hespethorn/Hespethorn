@@ -1,46 +1,19 @@
-# 🌐 Hespethorn Tech Growth Portfolio
-[![24h Crisis Resolution](https://img.shields.io/badge/Personality-ENTJ-orange?logo=bug)](https://www.16personalities.com/profile)
-![Environment Setup](https://img.shields.io/badge/Collaboration-Specialist-green?style=flat-square)
-![Decision Engine](https://img.shields.io/badge/decisions-24h-red?logo=git)
-![Knowledge Palace](https://img.shields.io/badge/Continuous-Learner-gold?logo=book)
-[![Stars](https://img.shields.io/github/stars/Hespethorn/Hespethorn)](https://github.com/Hespethorn/Hespethorn)
-## 📌 Core Identity
-- **Role**: Full Stack Developer | Tech Explorer
-- **Last Updated**: 📅 2025年10月30日
+# Hespethorn
 
-## 🔗 Contact Matrix
-- **GitHub**: [Hespethorn](https://github.com/Hespethorn) 🏙️  
-- **Email**: 17362995493@163.com ✉️  
-- **Language Proficiency**:  
-  ▸ 🇨🇳 Native: Chinese  
-  ▸ 🌐 English: CET-4 (Improving)  
+**C++ systems development · Embedded Linux · Runtime configuration**
 
-## 💻 Technical Stack
-### 🔧 Development Capabilities
-- **Languages**  
-  ▸ 🐞 Go | 🚀 C++ | ⚡ C | 🌐 HTML | 📝 Markdown  
+I came to software development from civil engineering. Today I build and test software on embedded Linux. I’m especially interested in what happens when a running system has to change its configuration without interrupting the code that depends on it.
 
-- **Tools**  
-  ▸ 💻 VS Code | 🧩 Git  
+## What I work on
 
-- **Platforms**  
-  ▸ 🐧 Linux | 🪟 Windows  
-## 🚀 Featured Projects
-<img align="right" src="https://github-readme-stats.vercel.app/api?username=Hespethorn&show_icons=true&icon_color=CE1D2D&text_color=718096&bg_color=ffffff&hide_title=true"  alt="水滴石穿" align="right" style="margin-bottom: 500px;"/>
-<!--https://github.com/anuraghazra/github-readme-stats?tab=readme-ov-file#disable-rate-limit-protections从大佬这里copy的效果!-->
+- **Embedded systems:** device communication, telemetry, and service integration on Linux and ARM64.
+- **Runtime configuration:** immutable snapshots, concurrent reads and updates, and versioned rollback.
+- **Reliability and performance:** reproducible tests for failure recovery, latency, and memory use.
 
-###  AI Code Assistant (2025)
+**Tools:** C/C++, Go, Python · Linux, Git, CMake
 
-- **Tech Stack**  
-  ▸ 🔗 LangChain | 🤖 CodeLlama  
-- **Core Features**  
-  ▸ 📄 Intelligent Document Generation  
-- **Performance**  
-  ▸ ✅ 91% Code Completion Accuracy  
+## 中文简介
 
-## ⭐ Professional Tags
+我本科读的是土木工程，目前从事 C++ 与嵌入式 Linux 软件开发。平时做设备通信、遥测和服务集成，也在研究一个具体问题：配置热更新和回滚时，如何让并发读取保持一致，以及为此要付出多少性能与内存成本。
 
-```text
-🤝 Collaboration Specialist | 🔧 DevOps Engineer | 🌐 Full Stack Developer
-💡 Open Source Contributor  | 🔍 Tech Researcher | 📚 Continuous Learner    
-```  
+**Contact / 联系：** [17362995493@163.com](mailto:17362995493@163.com)
